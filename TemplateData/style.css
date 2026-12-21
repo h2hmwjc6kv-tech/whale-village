@@ -5,7 +5,7 @@ html, body { width: 100%; height: 100%; overflow: hidden; background: #0B1525 }
 #unity-container.unity-mobile { position: fixed; width: 100%; height: 100% }
 #unity-canvas { background: #1F1F20 }
 .unity-mobile #unity-canvas { width: 100%; height: 100% }
-/* step 8: desktop — fit the 1080x1920 portrait canvas inside the window so it is never cropped at the top
+/* step 9: desktop — fit the 1080x1920 portrait canvas inside the window so it is never cropped at the top
    (e.g. 1920x945) while iPhone Safari (unity-mobile) still fills the whole screen */
 #unity-container.unity-desktop #unity-canvas {
   display: block;
